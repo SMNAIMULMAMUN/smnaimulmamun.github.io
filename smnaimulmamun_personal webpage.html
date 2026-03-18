@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S M Naimul Mamun — Physicist & Materials Scientist</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f5f3ee;
+  --bg2: #eceae3;
+  --ink: #1a1814;
+  --ink2: #4a4740;
+  --ink3: #8a8780;
+  --accent: #1a3a5c;
+  --accent2: #c8773a;
+  --border: #d4d0c8;
+  --white: #fafaf7;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 3rem;
+  height: 56px;
+}
+.nav-name {
+  font-family: 'DM Mono', monospace;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink2);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--accent); }
+
+/* HERO */
+#hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 56px;
+}
+.hero-left {
+  background: var(--accent);
+  padding: 6rem 4rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.hero-eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 1.5rem;
+}
+.hero-name {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  color: #fff;
+  line-height: 1.05;
+  margin-bottom: 2rem;
+}
+.hero-name em {
+  font-style: italic;
+  color: rgba(255,255,255,0.65);
+  display: block;
+  font-size: 0.7em;
+}
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 2.5rem;
+}
+.tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  padding: 5px 12px;
+  border: 1px solid rgba(255,255,255,0.25);
+  color: rgba(255,255,255,0.7);
+  border-radius: 2px;
+}
+.hero-links { display: flex; gap: 1rem; flex-wrap: wrap; }
+.hero-link {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--accent2);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(200,119,58,0.4);
+  padding-bottom: 2px;
+  transition: border-color 0.2s;
+}
+.hero-link:hover { border-color: var(--accent2); }
+
+.hero-right {
+  background: var(--white);
+  padding: 6rem 4rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.hero-intro-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin-bottom: 1rem;
+}
+.hero-intro {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.45rem;
+  line-height: 1.5;
+  color: var(--ink);
+  margin-bottom: 2rem;
+}
+.hero-interests {
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+}
+.hero-interests h4 {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin-bottom: 0.75rem;
+}
+.interest-list {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.interest-chip {
+  font-size: 12px;
+  background: var(--bg2);
+  color: var(--ink2);
+  padding: 4px 10px;
+  border-radius: 2px;
+}
+
+/* SECTION WRAPPER */
+section { padding: 5rem 0; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 3rem; }
+.section-header {
+  display: flex; align-items: baseline; gap: 1rem; margin-bottom: 3rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 1rem;
+}
+.section-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--ink3);
+  letter-spacing: 0.1em;
+}
+.section-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2rem;
+  color: var(--ink);
+}
+
+/* EDUCATION */
+#education { background: var(--white); }
+.edu-grid { display: grid; gap: 1.5px; }
+.edu-item {
+  background: var(--bg);
+  padding: 1.75rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  align-items: start;
+  transition: background 0.2s;
+}
+.edu-item:hover { background: var(--bg2); }
+.edu-degree {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.2rem;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+.edu-institution {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+.edu-detail {
+  font-size: 12px;
+  color: var(--ink3);
+  font-family: 'DM Mono', monospace;
+}
+.edu-meta {
+  text-align: right;
+}
+.edu-gpa {
+  font-family: 'DM Mono', monospace;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--accent2);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.edu-gpa-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink3);
+}
+.edu-year {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--ink3);
+  margin-top: 8px;
+}
+
+/* PUBLICATIONS */
+#publications { background: var(--bg); }
+.pub-list { display: grid; gap: 1.5px; }
+.pub-item {
+  background: var(--white);
+  padding: 1.5rem 2rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  transition: background 0.2s;
+}
+.pub-item:hover { background: var(--bg2); }
+.pub-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: var(--border);
+  line-height: 1;
+  min-width: 2.5rem;
+}
+.pub-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1rem;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+  line-height: 1.4;
+}
+.pub-authors {
+  font-size: 12px;
+  color: var(--ink3);
+  margin-bottom: 0.3rem;
+}
+.pub-authors strong { color: var(--accent); font-weight: 500; }
+.pub-journal {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--accent2);
+  letter-spacing: 0.02em;
+}
+.pub-badge {
+  display: inline-block;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  background: var(--bg2);
+  color: var(--ink3);
+  border-radius: 2px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* EXPERIENCE */
+#experience { background: var(--white); }
+.exp-list { display: grid; gap: 1.5px; }
+.exp-item {
+  background: var(--bg);
+  padding: 1.75rem 2rem;
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s, background 0.2s;
+}
+.exp-item:hover { border-left-color: var(--accent); background: var(--bg2); }
+.exp-header {
+  display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem; flex-wrap: wrap; gap: 0.5rem;
+}
+.exp-role {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.1rem;
+  color: var(--ink);
+}
+.exp-period {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  color: var(--ink3);
+  white-space: nowrap;
+}
+.exp-org {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+.exp-desc {
+  font-size: 13px;
+  color: var(--ink2);
+  line-height: 1.6;
+}
+
+/* PROJECTS */
+#projects { background: var(--bg); }
+.proj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5px;
+}
+.proj-item {
+  background: var(--white);
+  padding: 1.75rem;
+  transition: background 0.2s;
+}
+.proj-item:hover { background: var(--bg2); }
+.proj-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1rem;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+.proj-period {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: var(--ink3);
+  letter-spacing: 0.06em;
+  margin-bottom: 0.75rem;
+}
+.proj-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 0.75rem; }
+.proj-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  padding: 3px 8px;
+  background: var(--bg2);
+  color: var(--ink3);
+  border-radius: 2px;
+}
+
+/* SKILLS */
+#skills { background: var(--white); }
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5px;
+}
+.skill-group {
+  background: var(--bg);
+  padding: 1.75rem;
+}
+.skill-group-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+.skill-items { display: flex; flex-wrap: wrap; gap: 6px; }
+.skill-item {
+  font-size: 12px;
+  padding: 4px 10px;
+  background: var(--white);
+  color: var(--ink2);
+  border-radius: 2px;
+  border: 1px solid var(--border);
+}
+
+/* ACHIEVEMENTS */
+#achievements { background: var(--bg); }
+.ach-list { display: grid; gap: 1px; }
+.ach-item {
+  background: var(--white);
+  padding: 1.25rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  transition: background 0.2s;
+}
+.ach-item:hover { background: var(--bg2); }
+.ach-icon {
+  width: 36px; height: 36px;
+  background: var(--accent);
+  border-radius: 2px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: rgba(255,255,255,0.6);
+  letter-spacing: 0.05em;
+}
+.ach-text { font-size: 14px; color: var(--ink); }
+.ach-org { font-size: 12px; color: var(--ink3); margin-top: 2px; }
+
+/* FOOTER */
+footer {
+  background: var(--accent);
+  padding: 3rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-name {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.4rem;
+  color: #fff;
+}
+.footer-contact {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.8;
+}
+.footer-contact a { color: var(--accent2); text-decoration: none; }
+
+/* ANIMATIONS */
+.fade-in { opacity: 0; transform: translateY(18px); transition: opacity 0.55s ease, transform 0.55s ease; }
+.fade-in.visible { opacity: 1; transform: none; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  #hero { grid-template-columns: 1fr; }
+  .hero-left, .hero-right { padding: 3rem 2rem; }
+  nav { padding: 0 1.5rem; }
+  .nav-links { gap: 1rem; }
+  .container { padding: 0 1.5rem; }
+  footer { padding: 2rem 1.5rem; flex-direction: column; align-items: flex-start; }
+  .edu-item { grid-template-columns: 1fr; }
+  .edu-meta { text-align: left; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#hero" class="nav-name">S M N Mamun</a>
+  <ul class="nav-links">
+    <li><a href="#education">Education</a></li>
+    <li><a href="#publications">Papers</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Physicist &amp; Materials Scientist</div>
+    <h1 class="hero-name">
+      S M Naimul<br>Mamun
+      <em>MSc Materials Science &amp; Engineering</em>
+    </h1>
+    <div class="hero-tags">
+      <span class="tag">Quantum Materials</span>
+      <span class="tag">2D Materials</span>
+      <span class="tag">Nanofabrication</span>
+      <span class="tag">Defect Physics</span>
+    </div>
+    <div class="hero-links">
+      <a href="mailto:smnaimulmamun11@gmail.com" class="hero-link">smnaimulmamun11@gmail.com</a>
+      <a href="https://www.linkedin.com/in/smnaimulmamun5a7174112" target="_blank" class="hero-link">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=dYuGRJYAAAAJ&hl=en" target="_blank" class="hero-link">Google Scholar</a>
+      <a href="tel:8574504623" class="hero-link">(857) 450-4623</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-intro-label">Research Focus</div>
+    <p class="hero-intro">
+      Exploring the intersection of quantum materials, semiconductor defects, and nanofabrication — from wide-bandgap oxides to 2D materials for next-generation quantum and electronic devices.
+    </p>
+    <div class="hero-interests">
+      <h4>Research Interests</h4>
+      <div class="interest-list">
+        <span class="interest-chip">Quantum materials</span>
+        <span class="interest-chip">2D materials</span>
+        <span class="interest-chip">Wide-bandgap semiconductors</span>
+        <span class="interest-chip">Defect physics</span>
+        <span class="interest-chip">Nanofabrication</span>
+        <span class="interest-chip">Ga₂O₃ thin films</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Education</h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-item fade-in">
+        <div>
+          <div class="edu-degree">MSc, Materials Science and Engineering</div>
+          <div class="edu-institution">Boston University — Boston, MA</div>
+          <div class="edu-detail">2D materials · Semiconductor fabrication &amp; characterization · CO₂ Capture via Microwave-Regenerated MOF Sorbents</div>
+        </div>
+        <div class="edu-meta">
+          <div class="edu-gpa">3.2</div>
+          <div class="edu-gpa-label">GPA / 4.0</div>
+          <div class="edu-year">Aug 2024 – Jan 2026</div>
+        </div>
+      </div>
+      <div class="edu-item fade-in">
+        <div>
+          <div class="edu-degree">MSc in Physics</div>
+          <div class="edu-institution">Bangladesh University of Engineering &amp; Technology — Dhaka</div>
+          <div class="edu-detail">Thesis: Structural, Electrical, and Luminescence Properties of Zn-Doped β-Ga₂O₃ Thin Films</div>
+        </div>
+        <div class="edu-meta">
+          <div class="edu-gpa">3.5</div>
+          <div class="edu-gpa-label">GPA / 4.0</div>
+          <div class="edu-year">Aug 2021 – Dec 2023</div>
+        </div>
+      </div>
+      <div class="edu-item fade-in">
+        <div>
+          <div class="edu-degree">BSc in Physics</div>
+          <div class="edu-institution">Jagannath University — Dhaka</div>
+          <div class="edu-detail">Physics · Undergraduate Merit Scholarship recipient (2017–2019)</div>
+        </div>
+        <div class="edu-meta">
+          <div class="edu-gpa">3.65</div>
+          <div class="edu-gpa-label">GPA / 4.0</div>
+          <div class="edu-year">Apr 2015 – Oct 2019</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Publications</h2>
+    </div>
+    <div class="pub-list">
+      <div class="pub-item fade-in">
+        <div class="pub-num">01</div>
+        <div>
+          <div class="pub-title">Simulation and interpretation of zinc and nitrogen dopants induced defect emissions in monoclinic gallium oxide</div>
+          <div class="pub-authors"><strong>S.M.N. Mamun</strong>, S.F.U. Farhad, N.I. Tanvir, and M.A. Rahman</div>
+          <div class="pub-journal">Materials Today Physics 46, 101503 (2024)</div>
+        </div>
+      </div>
+      <div class="pub-item fade-in">
+        <div class="pub-num">02</div>
+        <div>
+          <div class="pub-title">Zinc dopant induced modulation of electronic structure and defect emissions in monoclinic gallium oxide</div>
+          <div class="pub-authors"><strong>S.M.N. Mamun</strong>, D.K. Paul, F. Matar, C. Ton-That, and M.A. Rahman</div>
+          <div class="pub-journal">J. Phys. Chem. C 128, 4722 (2024)</div>
+        </div>
+      </div>
+      <div class="pub-item fade-in">
+        <div class="pub-num">03</div>
+        <div>
+          <div class="pub-title">ZnO nanorods on Li-doped ZnO thin films for efficient p-n homo-junction light-emitting diodes</div>
+          <div class="pub-authors">M.A. Rahman, <strong>S.M.N. Mamun</strong>, A.K.M.A. Hossain, and C. Ton-That</div>
+          <div class="pub-journal">ACS Appl. Nano Mater. 6, 15757 (2023)</div>
+        </div>
+      </div>
+      <div class="pub-item fade-in">
+        <div class="pub-num">04</div>
+        <div>
+          <div class="pub-title">Impact of doping and hydrostatic pressure on structural, electronic, optical, and mechanical properties of novel double halide perovskite Cs₂LiGaBr₆</div>
+          <div class="pub-authors">D.K. Paul, W.T. Chaudhry, <strong>S.M.N. Mamun</strong>, M.L. Rahman, A.F.M.Y. Haider, and F.H. Haque</div>
+          <div class="pub-journal">ChemPhysMater (2024)</div>
+        </div>
+      </div>
+      <div class="pub-item fade-in">
+        <div class="pub-num">05</div>
+        <div>
+          <div class="pub-title">Impact of Cr substitution on the structural, morphological, dielectric, and electrical properties of MgCo₂O₄ nanoparticles</div>
+          <div class="pub-authors">S. Halder, K. Hoque, T.C. Paul, G.G. Biswas, M.A.R. Sarker, <strong>S.M.N. Mamun</strong>, and M.E. Hossain</div>
+          <div class="pub-journal">Results Surf. Interfaces 5, 100028 (2021)</div>
+        </div>
+      </div>
+      <div class="pub-item fade-in">
+        <div class="pub-num">C1</div>
+        <div>
+          <div class="pub-title">Effect of temperature on the luminescence properties of Ga₂O₃ micro flowers <span class="pub-badge">Conference</span></div>
+          <div class="pub-authors"><strong>S.M.N. Mamun</strong>, C. Ton-That, M.A. Rahman</div>
+          <div class="pub-journal">1st International Conference on Frontier of Science, BUET, Nov 2022</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Experience</h2>
+    </div>
+    <div class="exp-list">
+      <div class="exp-item fade-in">
+        <div class="exp-header">
+          <div class="exp-role">Graduate Research Fellow</div>
+          <div class="exp-period">Sep 2024 – Aug 2025</div>
+        </div>
+        <div class="exp-org">Boston University — Division of Materials Science and Engineering</div>
+        <div class="exp-desc">Research in 2D materials and semiconductor fabrication, focusing on nanoscale characterization and device development for quantum applications.</div>
+      </div>
+      <div class="exp-item fade-in">
+        <div class="exp-header">
+          <div class="exp-role">Teaching Assistant</div>
+          <div class="exp-period">Jan 2025 – Apr 2025</div>
+        </div>
+        <div class="exp-org">Boston University — Dept. of Mechanical Engineering (ENG ME 304: Energy &amp; Thermodynamics)</div>
+        <div class="exp-desc">Assisted with laboratory instruction, student sessions, exam supervision, and grading of assignments and lab reports.</div>
+      </div>
+      <div class="exp-item fade-in">
+        <div class="exp-header">
+          <div class="exp-role">Teaching Assistant</div>
+          <div class="exp-period">Aug 2023 – Jul 2024</div>
+        </div>
+        <div class="exp-org">BRAC University — Dept. of Mathematics &amp; Natural Sciences, Dhaka</div>
+        <div class="exp-desc">Conducted laboratory classes in Mechanics and Electronics; evaluated lab reports and delivered constructive feedback to enhance student learning outcomes.</div>
+      </div>
+      <div class="exp-item fade-in">
+        <div class="exp-header">
+          <div class="exp-role">Graduate Research Fellow</div>
+          <div class="exp-period">Dec 2022 – Jul 2023</div>
+        </div>
+        <div class="exp-org">Bangladesh University of Engineering &amp; Technology</div>
+        <div class="exp-desc">Conducted experimental research on Zn-doped β-Ga₂O₃ thin films, investigating structural, electrical, and luminescence properties for semiconductor applications.</div>
+      </div>
+      <div class="exp-item fade-in">
+        <div class="exp-header">
+          <div class="exp-role">Ambassador</div>
+          <div class="exp-period">Jan 2020 – Present</div>
+        </div>
+        <div class="exp-org">International Astronomy and Astrophysics Competition (IAAC)</div>
+        <div class="exp-desc">Promote IAAC and coordinate local student groups in Dhaka. Host astronomy events, workshops, stargazing sessions, study groups, and presentations.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-item fade-in">
+        <div class="proj-title">2D GaN Fabrication and Characterization</div>
+        <div class="proj-period">Jul 2025 – Present</div>
+        <p style="font-size:13px;color:var(--ink2)">Fabrication and characterization of 2D GaN using CVT/CVD and advanced spectroscopy and microscopy techniques.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">CVT/CVD</span><span class="proj-tag">SEM</span><span class="proj-tag">XPS</span><span class="proj-tag">Photolithography</span><span class="proj-tag">PL</span><span class="proj-tag">Raman</span>
+        </div>
+      </div>
+      <div class="proj-item fade-in">
+        <div class="proj-title">CO₂ Capture via Microwave-Regenerated MOF–Substrate Sorbents</div>
+        <div class="proj-period">Nov 2025 – Present</div>
+        <p style="font-size:13px;color:var(--ink2)">MOF synthesis and dynamic adsorption testing for efficient carbon capture with microwave-assisted regeneration.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">MOF Synthesis</span><span class="proj-tag">SEM</span><span class="proj-tag">XRD</span><span class="proj-tag">TGA</span>
+        </div>
+      </div>
+      <div class="proj-item fade-in">
+        <div class="proj-title">Molecular Dynamics Simulation of Ion Implantation</div>
+        <div class="proj-period">Class Project</div>
+        <p style="font-size:13px;color:var(--ink2)">Simulated ion implantation and silicon/vacancy diffusion in semiconductor crystals using LAMMPS and OVITO.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">LAMMPS</span><span class="proj-tag">OVITO</span><span class="proj-tag">MD Simulation</span>
+        </div>
+      </div>
+      <div class="proj-item fade-in">
+        <div class="proj-title">Fabrication of MEMS Electromechanical Transducer Device</div>
+        <div class="proj-period">Dec 2024 – Mar 2025</div>
+        <p style="font-size:13px;color:var(--ink2)">Full device fabrication cycle including mask/layout design, photolithography, and thin-film deposition.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">MEMS</span><span class="proj-tag">Photolithography</span><span class="proj-tag">Thin-film deposition</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Technical Skills</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group fade-in">
+        <div class="skill-group-label">Nanofabrication &amp; Processing</div>
+        <div class="skill-items">
+          <span class="skill-item">Photolithography (Heidelberg MLA150)</span>
+          <span class="skill-item">E-beam Evaporation</span>
+          <span class="skill-item">Thermal Evaporation</span>
+          <span class="skill-item">CVD / CVT</span>
+          <span class="skill-item">Plasma Asher</span>
+          <span class="skill-item">Sputter Deposition</span>
+        </div>
+      </div>
+      <div class="skill-group fade-in">
+        <div class="skill-group-label">Characterization</div>
+        <div class="skill-items">
+          <span class="skill-item">SEM</span>
+          <span class="skill-item">XRD</span>
+          <span class="skill-item">Raman Spectroscopy</span>
+          <span class="skill-item">XPS</span>
+          <span class="skill-item">Ellipsometry</span>
+          <span class="skill-item">UV-Vis</span>
+          <span class="skill-item">Hall Measurement</span>
+          <span class="skill-item">4-Point Probe</span>
+          <span class="skill-item">PL</span>
+        </div>
+      </div>
+      <div class="skill-group fade-in">
+        <div class="skill-group-label">Simulation &amp; Software</div>
+        <div class="skill-items">
+          <span class="skill-item">Materials Studio (CASTEP)</span>
+          <span class="skill-item">LAMMPS</span>
+          <span class="skill-item">Python</span>
+          <span class="skill-item">MATLAB</span>
+          <span class="skill-item">CasaXPS</span>
+          <span class="skill-item">OVITO</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="section-num">06</span>
+      <h2 class="section-title">Achievements &amp; Memberships</h2>
+    </div>
+    <div class="ach-list">
+      <div class="ach-item fade-in">
+        <div class="ach-icon">NST</div>
+        <div>
+          <div class="ach-text">National Science and Technology (NST) Fellowship</div>
+          <div class="ach-org">Ministry of Science and Technology, Bangladesh — 2023</div>
+        </div>
+      </div>
+      <div class="ach-item fade-in">
+        <div class="ach-icon">PGF</div>
+        <div>
+          <div class="ach-text">Postgraduate Fellowship</div>
+          <div class="ach-org">Bangladesh University of Engineering &amp; Technology — 2022</div>
+        </div>
+      </div>
+      <div class="ach-item fade-in">
+        <div class="ach-icon">SCH</div>
+        <div>
+          <div class="ach-text">Undergraduate Merit Scholarship</div>
+          <div class="ach-org">Jagannath University — 2017–2019</div>
+        </div>
+      </div>
+      <div class="ach-item fade-in">
+        <div class="ach-icon">QC</div>
+        <div>
+          <div class="ach-text">QuARC 2025, Quantum Computing Student Association (QCSA)</div>
+          <div class="ach-org">University of California, Los Angeles (UCLA)</div>
+        </div>
+      </div>
+      <div class="ach-item fade-in">
+        <div class="ach-icon">APS</div>
+        <div>
+          <div class="ach-text">Member, American Physical Society</div>
+          <div class="ach-org">Active membership</div>
+        </div>
+      </div>
+      <div class="ach-item fade-in">
+        <div class="ach-icon">ICL</div>
+        <div>
+          <div class="ach-text">International Conference on Light-Matter Interaction (ICLMIN-2021)</div>
+          <div class="ach-org">Online — 2021</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-name">S M Naimul Mamun</div>
+    <div style="font-family:'DM Mono',monospace;font-size:11px;color:rgba(255,255,255,0.4);margin-top:4px;">Boston, MA 02134</div>
+  </div>
+  <div class="footer-contact">
+    <a href="mailto:smnaimulmamun11@gmail.com">smnaimulmamun11@gmail.com</a><br>
+    <a href="https://scholar.google.com/citations?user=dYuGRJYAAAAJ&hl=en" target="_blank">Google Scholar</a> ·
+    <a href="https://www.linkedin.com/in/smnaimulmamun5a7174112" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
